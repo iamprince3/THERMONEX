@@ -1,0 +1,12 @@
+ID,Action,Expected invariant,Observed
+T01,Reset,Both plants 24C and ledgers zero,PENDING
+T02,Start and same workloads,Both see same four IT inputs,PENDING
+T03,Initial 40kW with 30kW single chiller,Positive shortage; no overcapacity,PENDING
+T04,All chillers fault,All chiller commands OFF,PENDING
+T05,Lead chiller fault while stage requested,Available lag chiller takes over,PENDING
+T06,Sensor invalid,All chiller commands OFF and alarm ON,PENDING
+T07,Stepped IT and ambient,Energy ledgers nondecreasing,PENDING
+T08,IT zero,PUE guard avoids division by zero,PENDING
+T09,Both policies repeated identical input,Record cooling energy and temperature violations separately,PENDING
+T10,Temperature exceeds 27C,Violation counter increments,PENDING
+T11,Extended runs,Thermal balance residual small and no capacity overrun,PENDING

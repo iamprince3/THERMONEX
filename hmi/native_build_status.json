@@ -1,0 +1,16 @@
+{
+  "views": [
+    {
+      "page": "Main",
+      "element_count": 56
+    }
+  ],
+  "native_elements": 56,
+  "typed_bindings": 52,
+  "movement_property_literals": 0,
+  "compile_errors": 0,
+  "compile_warnings": 0,
+  "fallback_controls": 0,
+  "runtime_gui": "NOT_RUN",
+  "runtime_note": "No live GUI rendering or interaction evidence."
+}

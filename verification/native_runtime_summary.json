@@ -1,0 +1,23 @@
+{
+  "actual_executed": 11,
+  "application_state": "run",
+  "actual_passed": 11,
+  "per_assertion": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "name": "THERMONEX",
+  "simulator_stopped_logged_out": true,
+  "native_runtime": "PASS",
+  "expected": 11,
+  "actual_failed": 0
+}

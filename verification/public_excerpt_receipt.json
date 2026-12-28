@@ -1,0 +1,15 @@
+{
+  "scope": "Only complete machine-specific path lines excluded; all diagnostic summary and assertion values retained. No fresh runtime execution performed by publication review.",
+  "omitted_line_counts": {
+    "compile": 1,
+    "runtime": 0,
+    "hmi_build": 1
+  },
+  "input_sha256": {
+    "native_compile_log": "6682b187a557adaca1e2a9069486f30d9268f67e979d152646cc876a5d5b455f",
+    "native_runtime_log": "08860fc4c24b9c7c4123d864d00247457248d5648c2efc1576e005a41bfccadb",
+    "native_hmi_build_log": "91abb22632c95106d6c8275453c3360e5305bdbf3e50227cb9fceaa48954c009",
+    "native_roundtrip_xml": "55576d2bbf80102450920ea63fc2b05ff4143548eae235ce3f78a67fdc7583ae",
+    "native_import_candidate_xml": "d15b890fa4b51d5bfc2bf8b0040d166317a1ab58895149dfbd3484193d3e0f24"
+  }
+}

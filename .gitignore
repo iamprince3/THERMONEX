@@ -1,0 +1,7 @@
+*.project
+*.projectarchive
+*.compiled-library
+*.library
+*.export
+.env*
+*.log.local

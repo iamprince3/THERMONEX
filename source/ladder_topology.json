@@ -1,0 +1,550 @@
+{
+  "source": "exact native roundtrip PLCopen XML",
+  "nodes": [
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "leftPowerRail",
+      "local_id": "0",
+      "variable": "",
+      "negated": null,
+      "parents": []
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "5",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "6",
+      "variable": "xStop",
+      "negated": "true",
+      "parents": [
+        "5"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "7",
+      "variable": "xReset",
+      "negated": "true",
+      "parents": [
+        "6"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "8",
+      "variable": "xStartPulse",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "9",
+      "variable": "xStop",
+      "negated": "true",
+      "parents": [
+        "8"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "10",
+      "variable": "xReset",
+      "negated": "true",
+      "parents": [
+        "9"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "coil",
+      "local_id": "11",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "7",
+        "10"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "15",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "16",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "15"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "17",
+      "variable": "xReq1",
+      "negated": null,
+      "parents": [
+        "16"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "18",
+      "variable": "xFault1",
+      "negated": "true",
+      "parents": [
+        "17"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "coil",
+      "local_id": "19",
+      "variable": "xCh1",
+      "negated": null,
+      "parents": [
+        "18"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "24",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "25",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "24"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "26",
+      "variable": "xReq2",
+      "negated": null,
+      "parents": [
+        "25"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "27",
+      "variable": "xFault2",
+      "negated": "true",
+      "parents": [
+        "26"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "28",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "29",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "28"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "30",
+      "variable": "xReq1",
+      "negated": null,
+      "parents": [
+        "29"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "31",
+      "variable": "xFault1",
+      "negated": null,
+      "parents": [
+        "30"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "32",
+      "variable": "xFault2",
+      "negated": "true",
+      "parents": [
+        "31"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "coil",
+      "local_id": "33",
+      "variable": "xCh2",
+      "negated": null,
+      "parents": [
+        "27",
+        "32"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "38",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "39",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "38"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "40",
+      "variable": "xReq3",
+      "negated": null,
+      "parents": [
+        "39"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "41",
+      "variable": "xFault3",
+      "negated": "true",
+      "parents": [
+        "40"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "42",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "43",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "42"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "44",
+      "variable": "xReq2",
+      "negated": null,
+      "parents": [
+        "43"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "45",
+      "variable": "xFault1",
+      "negated": null,
+      "parents": [
+        "44"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "46",
+      "variable": "xFault3",
+      "negated": "true",
+      "parents": [
+        "45"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "47",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "48",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "47"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "49",
+      "variable": "xReq2",
+      "negated": null,
+      "parents": [
+        "48"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "50",
+      "variable": "xFault2",
+      "negated": null,
+      "parents": [
+        "49"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "51",
+      "variable": "xFault3",
+      "negated": "true",
+      "parents": [
+        "50"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "52",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "53",
+      "variable": "xSensorValid",
+      "negated": null,
+      "parents": [
+        "52"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "54",
+      "variable": "xReq1",
+      "negated": null,
+      "parents": [
+        "53"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "55",
+      "variable": "xFault1",
+      "negated": null,
+      "parents": [
+        "54"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "56",
+      "variable": "xFault2",
+      "negated": null,
+      "parents": [
+        "55"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "57",
+      "variable": "xFault3",
+      "negated": "true",
+      "parents": [
+        "56"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "coil",
+      "local_id": "58",
+      "variable": "xCh3",
+      "negated": null,
+      "parents": [
+        "41",
+        "46",
+        "51",
+        "57"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "63",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "64",
+      "variable": "xSensorValid",
+      "negated": "true",
+      "parents": [
+        "63"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "65",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "66",
+      "variable": "xFault1",
+      "negated": null,
+      "parents": [
+        "65"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "67",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "68",
+      "variable": "xFault2",
+      "negated": null,
+      "parents": [
+        "67"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "69",
+      "variable": "xRun",
+      "negated": null,
+      "parents": [
+        "0"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "contact",
+      "local_id": "70",
+      "variable": "xFault3",
+      "negated": null,
+      "parents": [
+        "69"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "coil",
+      "local_id": "71",
+      "variable": "xAlarm",
+      "negated": null,
+      "parents": [
+        "64",
+        "66",
+        "68",
+        "70"
+      ]
+    },
+    {
+      "pou": "FB_ThermoControl",
+      "node_type": "rightPowerRail",
+      "local_id": "2147483647",
+      "variable": "",
+      "negated": null,
+      "parents": []
+    }
+  ],
+  "coil_count": 5
+}

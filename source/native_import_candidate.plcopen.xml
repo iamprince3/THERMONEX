@@ -1,0 +1,810 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0200" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <fileHeader companyName="Engineering study" productName="PLCopen IEC authoring" productVersion="0.3" creationDateTime="2026-12-27T00:00:00Z" />
+  <contentHeader name="THERMONEX" version="0.3" author="Prince Kumar" language="en">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="1" y="1" />
+      </fbd>
+      <ld>
+        <scaling x="1" y="1" />
+      </ld>
+      <sfc>
+        <scaling x="1" y="1" />
+      </sfc>
+    </coordinateInfo>
+  </contentHeader>
+  <types>
+    <dataTypes />
+    <pous>
+      <pou name="FB_ThermoControl" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="xStartPulse">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xStop">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xReset">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xSensorValid">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xReq1">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xReq2">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xReq3">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xFault1">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xFault2">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xFault3">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="xRun">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xCh1">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xCh2">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xCh3">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xAlarm">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+          </outputVars>
+        </interface>
+        <body>
+          <LD>
+            <leftPowerRail localId="0"><position x="0" y="0" /><connectionPointOut formalParameter="none" /></leftPowerRail><comment localId="63" height="0" width="0"><position x="0" y="0" /><content><xhtml:xhtml>Original network 1</xhtml:xhtml></content></comment><vendorElement localId="64"><position x="0" y="0" /><alternativeText><xhtml:xhtml>Network 1</xhtml:xhtml></alternativeText><addData><data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation"><ElementType>networktitle</ElementType></data></addData></vendorElement><contact localId="2" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="3" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="2" /></connectionPointIn><connectionPointOut /><variable>xStop</variable></contact><contact localId="4" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="3" /></connectionPointIn><connectionPointOut /><variable>xReset</variable></contact><contact localId="5" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xStartPulse</variable></contact><contact localId="6" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="5" /></connectionPointIn><connectionPointOut /><variable>xStop</variable></contact><contact localId="7" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="6" /></connectionPointIn><connectionPointOut /><variable>xReset</variable></contact><coil localId="8" negated="false" storage="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="4" /><connection refLocalId="7" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></coil><comment localId="65" height="0" width="0"><position x="0" y="0" /><content><xhtml:xhtml>Original network 2</xhtml:xhtml></content></comment><vendorElement localId="66"><position x="0" y="0" /><alternativeText><xhtml:xhtml>Network 2</xhtml:xhtml></alternativeText><addData><data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation"><ElementType>networktitle</ElementType></data></addData></vendorElement><contact localId="11" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="12" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="11" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="13" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="12" /></connectionPointIn><connectionPointOut /><variable>xReq1</variable></contact><contact localId="14" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="13" /></connectionPointIn><connectionPointOut /><variable>xFault1</variable></contact><coil localId="15" negated="false" storage="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="14" /></connectionPointIn><connectionPointOut /><variable>xCh1</variable></coil><comment localId="67" height="0" width="0"><position x="0" y="0" /><content><xhtml:xhtml>Original network 3</xhtml:xhtml></content></comment><vendorElement localId="68"><position x="0" y="0" /><alternativeText><xhtml:xhtml>Network 3</xhtml:xhtml></alternativeText><addData><data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation"><ElementType>networktitle</ElementType></data></addData></vendorElement><contact localId="18" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="19" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="18" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="20" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="19" /></connectionPointIn><connectionPointOut /><variable>xReq2</variable></contact><contact localId="21" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="20" /></connectionPointIn><connectionPointOut /><variable>xFault2</variable></contact><contact localId="22" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="23" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="22" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="24" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="23" /></connectionPointIn><connectionPointOut /><variable>xReq1</variable></contact><contact localId="25" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="24" /></connectionPointIn><connectionPointOut /><variable>xFault1</variable></contact><contact localId="26" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="25" /></connectionPointIn><connectionPointOut /><variable>xFault2</variable></contact><coil localId="27" negated="false" storage="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="21" /><connection refLocalId="26" /></connectionPointIn><connectionPointOut /><variable>xCh2</variable></coil><comment localId="69" height="0" width="0"><position x="0" y="0" /><content><xhtml:xhtml>Original network 4</xhtml:xhtml></content></comment><vendorElement localId="70"><position x="0" y="0" /><alternativeText><xhtml:xhtml>Network 4</xhtml:xhtml></alternativeText><addData><data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation"><ElementType>networktitle</ElementType></data></addData></vendorElement><contact localId="30" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="31" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="30" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="32" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="31" /></connectionPointIn><connectionPointOut /><variable>xReq3</variable></contact><contact localId="33" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="32" /></connectionPointIn><connectionPointOut /><variable>xFault3</variable></contact><contact localId="34" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="35" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="34" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="36" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="35" /></connectionPointIn><connectionPointOut /><variable>xReq2</variable></contact><contact localId="37" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="36" /></connectionPointIn><connectionPointOut /><variable>xFault1</variable></contact><contact localId="38" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="37" /></connectionPointIn><connectionPointOut /><variable>xFault3</variable></contact><contact localId="39" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="40" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="39" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="41" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="40" /></connectionPointIn><connectionPointOut /><variable>xReq2</variable></contact><contact localId="42" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="41" /></connectionPointIn><connectionPointOut /><variable>xFault2</variable></contact><contact localId="43" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="42" /></connectionPointIn><connectionPointOut /><variable>xFault3</variable></contact><contact localId="44" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="45" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="44" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="46" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="45" /></connectionPointIn><connectionPointOut /><variable>xReq1</variable></contact><contact localId="47" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="46" /></connectionPointIn><connectionPointOut /><variable>xFault1</variable></contact><contact localId="48" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="47" /></connectionPointIn><connectionPointOut /><variable>xFault2</variable></contact><contact localId="49" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="48" /></connectionPointIn><connectionPointOut /><variable>xFault3</variable></contact><coil localId="50" negated="false" storage="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="33" /><connection refLocalId="38" /><connection refLocalId="43" /><connection refLocalId="49" /></connectionPointIn><connectionPointOut /><variable>xCh3</variable></coil><comment localId="71" height="0" width="0"><position x="0" y="0" /><content><xhtml:xhtml>Original network 5</xhtml:xhtml></content></comment><vendorElement localId="72"><position x="0" y="0" /><alternativeText><xhtml:xhtml>Network 5</xhtml:xhtml></alternativeText><addData><data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation"><ElementType>networktitle</ElementType></data></addData></vendorElement><contact localId="53" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="54" negated="true" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="53" /></connectionPointIn><connectionPointOut /><variable>xSensorValid</variable></contact><contact localId="55" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="56" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="55" /></connectionPointIn><connectionPointOut /><variable>xFault1</variable></contact><contact localId="57" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="58" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="57" /></connectionPointIn><connectionPointOut /><variable>xFault2</variable></contact><contact localId="59" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="0" /></connectionPointIn><connectionPointOut /><variable>xRun</variable></contact><contact localId="60" negated="false" storage="none" edge="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="59" /></connectionPointIn><connectionPointOut /><variable>xFault3</variable></contact><coil localId="61" negated="false" storage="none"><position x="0" y="0" /><connectionPointIn><connection refLocalId="54" /><connection refLocalId="56" /><connection refLocalId="58" /><connection refLocalId="60" /></connectionPointIn><connectionPointOut /><variable>xAlarm</variable></coil><rightPowerRail localId="2147483646"><position x="0" y="0" /><connectionPointIn /></rightPowerRail></LD>
+        </body>
+      <addData><data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation"><InterfaceAsPlainText><xhtml:xhtml>FUNCTION_BLOCK FB_ThermoControl
+VAR_INPUT
+    xStartPulse, xStop, xReset, xSensorValid, xReq1, xReq2, xReq3 : BOOL;
+    xFault1, xFault2, xFault3 : BOOL;
+END_VAR
+VAR_OUTPUT
+    xRun, xCh1, xCh2, xCh3, xAlarm : BOOL;
+END_VAR
+</xhtml:xhtml></InterfaceAsPlainText></data></addData></pou>
+      <pou name="FB_ThermoDispatch" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="xPredictive">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="aIT">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="aTemp">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="iStages">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="rEstimatedKw">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rMaxTemp">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rForecast">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+          </outputVars>
+          <localVars>
+            <variable name="i">
+              <type>
+                <INT />
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST><xhtml:xhtml>
+            rEstimatedKw := 0.0; rMaxTemp := aTemp[1];
+FOR i:=1 TO 4 DO
+    rEstimatedKw:=rEstimatedKw+LIMIT(0.0,aIT[i],25.0);
+    rMaxTemp:=MAX(rMaxTemp,aTemp[i]);
+END_FOR;
+rForecast:=rMaxTemp + (rEstimatedKw/4.0)*30.0/300.0;
+iStages:=0;
+IF xPredictive THEN
+    IF rForecast&gt;25.0 OR rMaxTemp &gt; 24.5 THEN iStages:=1; END_IF;
+    IF rEstimatedKw&gt;30.0 AND rForecast&gt;25.0 THEN iStages:=2; END_IF;
+    IF rEstimatedKw&gt;60.0 AND rForecast&gt;25.0 THEN iStages:=3; END_IF;
+ELSE
+    IF rMaxTemp&gt;24.5 THEN iStages:=1; END_IF;
+    IF rMaxTemp&gt;26.0 THEN iStages:=2; END_IF;
+    IF rMaxTemp&gt;27.0 THEN iStages:=3; END_IF;
+END_IF;
+          </xhtml:xhtml></ST>
+        </body>
+      <addData><data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation"><InterfaceAsPlainText><xhtml:xhtml>FUNCTION_BLOCK FB_ThermoDispatch
+VAR_INPUT
+    xPredictive : BOOL;
+    aIT : ARRAY[1..4] OF REAL;
+    aTemp : ARRAY[1..4] OF REAL;
+END_VAR
+VAR_OUTPUT
+    iStages : INT;
+    rEstimatedKw, rMaxTemp, rForecast : REAL;
+END_VAR
+VAR
+    i : INT;
+END_VAR
+</xhtml:xhtml></InterfaceAsPlainText></data></addData></pou>
+      <pou name="FB_ThermoPlant" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="xReset">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xCh1">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xCh2">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xCh3">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="aIT">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="rAmbient">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="aTemp">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+              <initialValue>
+                <arrayValue>
+                  <value>
+                    <simpleValue value="24.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="24.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="24.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="24.0" />
+                  </value>
+                </arrayValue>
+              </initialValue>
+            </variable>
+            <variable name="rITKWh">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rFacilityKWh">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rCoolingKWh">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rPUE">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rBalanceKJ">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rMaxTemp">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rCoolingThermalKW">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rCapacityShortKW">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="iViolationTicks">
+              <type>
+                <DINT />
+              </type>
+            </variable>
+          </outputVars>
+          <localVars>
+            <variable name="i">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="iOn">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="aLoad">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+            <variable name="rLoad">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rITHere">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rOld">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rCooling">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+            <variable name="rElectrical">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST><xhtml:xhtml>
+            IF xReset THEN
+    FOR i:=1 TO 4 DO aTemp[i]:=24.0; END_FOR;
+    rITKWh:=0.0; rFacilityKWh:=0.0; rCoolingKWh:=0.0;
+    rPUE:=0.0; rBalanceKJ:=0.0; iViolationTicks:=0;
+    rMaxTemp:=24.0; rCoolingThermalKW:=0.0; rCapacityShortKW:=0.0;
+ELSE
+    iOn:=0;
+    IF xCh1 THEN iOn:=iOn+1; END_IF;
+    IF xCh2 THEN iOn:=iOn+1; END_IF;
+    IF xCh3 THEN iOn:=iOn+1; END_IF;
+    rITHere:=0.0; rLoad:=0.0;
+    FOR i:=1 TO 4 DO
+        rITHere:=rITHere+LIMIT(0.0,aIT[i],25.0);
+        aLoad[i]:=LIMIT(0.0,aIT[i],25.0)+(rAmbient-aTemp[i])*0.2;
+        rLoad:=rLoad+MAX(0.0,aLoad[i]+MAX(0.0,aTemp[i]-24.0)*2.0);
+    END_FOR;
+    rCoolingThermalKW:=MIN(INT_TO_REAL(iOn)*30.0,rLoad);
+    rCapacityShortKW:=MAX(0.0,rLoad-rCoolingThermalKW);
+    rBalanceKJ:=0.0; rMaxTemp:=-1000.0;
+    FOR i:=1 TO 4 DO
+        rCooling:=0.0;
+        IF rLoad&gt;0.0 THEN
+            rCooling:=rCoolingThermalKW*MAX(0.0,aLoad[i]+MAX(0.0,aTemp[i]-24.0)*2.0)/rLoad;
+        END_IF;
+        rOld:=aTemp[i];
+        aTemp[i]:=rOld+5.0*(aLoad[i]-rCooling)/300.0;
+        rBalanceKJ:=rBalanceKJ+300.0*(aTemp[i]-rOld)-5.0*(aLoad[i]-rCooling);
+        rMaxTemp:=MAX(rMaxTemp,aTemp[i]);
+    END_FOR;
+    IF rMaxTemp&gt;27.0 THEN iViolationTicks:=iViolationTicks+1; END_IF;
+    rElectrical:=rCoolingThermalKW/3.2+INT_TO_REAL(iOn)*0.6;
+    rCoolingKWh:=rCoolingKWh+rElectrical*5.0/3600.0;
+    rITKWh:=rITKWh+rITHere*5.0/3600.0;
+    rFacilityKWh:=rFacilityKWh+(rITHere+rElectrical+2.0)*5.0/3600.0;
+    IF rITKWh&gt;0.0 THEN rPUE:=rFacilityKWh/rITKWh; END_IF;
+END_IF;
+          </xhtml:xhtml></ST>
+        </body>
+      <addData><data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation"><InterfaceAsPlainText><xhtml:xhtml>FUNCTION_BLOCK FB_ThermoPlant
+VAR_INPUT
+    xReset, xCh1, xCh2, xCh3 : BOOL;
+    aIT : ARRAY[1..4] OF REAL;
+    rAmbient : REAL;
+END_VAR
+VAR_OUTPUT
+    aTemp : ARRAY[1..4] OF REAL := [24.0,24.0,24.0,24.0];
+    rITKWh, rFacilityKWh, rCoolingKWh, rPUE, rBalanceKJ : REAL;
+    rMaxTemp, rCoolingThermalKW, rCapacityShortKW : REAL;
+    iViolationTicks : DINT;
+END_VAR
+VAR
+    i, iOn : INT;
+    aLoad : ARRAY[1..4] OF REAL;
+    rLoad, rITHere, rOld, rCooling, rElectrical : REAL;
+END_VAR
+</xhtml:xhtml></InterfaceAsPlainText></data></addData></pou>
+      <pou name="FB_ThermoTests" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="xReset">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xExecute">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="xDone">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xAllPass">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="iPassed">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="iStep">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="aPass">
+              <type>
+                <array>
+                  <dimension lower="1" upper="11" />
+                  <baseType>
+                    <BOOL />
+                  </baseType>
+                </array>
+              </type>
+            </variable>
+          </outputVars>
+          <localVars>
+            <variable name="ctl">
+              <type>
+                <derived name="FB_ThermoControl" />
+              </type>
+            </variable>
+            <variable name="base">
+              <type>
+                <derived name="FB_ThermoPlant" />
+              </type>
+            </variable>
+            <variable name="candidate">
+              <type>
+                <derived name="FB_ThermoPlant" />
+              </type>
+            </variable>
+            <variable name="bDispatch">
+              <type>
+                <derived name="FB_ThermoDispatch" />
+              </type>
+            </variable>
+            <variable name="cDispatch">
+              <type>
+                <derived name="FB_ThermoDispatch" />
+              </type>
+            </variable>
+            <variable name="aIT">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+              <initialValue>
+                <arrayValue>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                </arrayValue>
+              </initialValue>
+            </variable>
+            <variable name="i">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="j">
+              <type>
+                <INT />
+              </type>
+            </variable>
+            <variable name="rPrior">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST><xhtml:xhtml>
+            IF xReset THEN
+    xDone:=FALSE; xAllPass:=FALSE; iPassed:=0; iStep:=0;
+    FOR i:=1 TO 11 DO aPass[i]:=FALSE; END_FOR;
+    FOR i:=1 TO 4 DO aIT[i]:=10.0; END_FOR;
+    ctl(xStartPulse:=FALSE,xStop:=TRUE,xReset:=TRUE,xSensorValid:=TRUE,xReq1:=FALSE,xReq2:=FALSE,xReq3:=FALSE,xFault1:=FALSE,xFault2:=FALSE,xFault3:=FALSE);
+    base(xReset:=TRUE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+    candidate(xReset:=TRUE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+ELSIF xExecute AND NOT xDone THEN
+    CASE iStep OF
+    0:
+        aPass[1]:= base.rFacilityKWh=0.0 AND candidate.rFacilityKWh=0.0 AND ABS(base.aTemp[1]-24.0)&lt;0.001 AND ABS(candidate.aTemp[4]-24.0)&lt;0.001;
+    1:
+        bDispatch(xPredictive:=FALSE,aIT:=aIT,aTemp:=base.aTemp);
+        cDispatch(xPredictive:=TRUE,aIT:=aIT,aTemp:=candidate.aTemp);
+        aPass[2]:= ABS(bDispatch.rEstimatedKw-cDispatch.rEstimatedKw)&lt;0.001 AND ABS(bDispatch.rEstimatedKw-40.0)&lt;0.001;
+    2:
+        base(xReset:=FALSE,xCh1:=TRUE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        aPass[3]:=ABS(base.rCoolingThermalKW-30.0)&lt;0.001 AND ABS(base.rCapacityShortKW-10.0)&lt;0.001 AND base.rPUE&gt;1.0;
+    3:
+        ctl(xStartPulse:=TRUE,xStop:=FALSE,xReset:=FALSE,xSensorValid:=TRUE,xReq1:=TRUE,xReq2:=TRUE,xReq3:=TRUE,xFault1:=TRUE,xFault2:=TRUE,xFault3:=TRUE);
+        aPass[4]:=NOT ctl.xCh1 AND NOT ctl.xCh2 AND NOT ctl.xCh3 AND ctl.xAlarm;
+    4:
+        ctl(xStartPulse:=FALSE,xStop:=FALSE,xReset:=FALSE,xSensorValid:=TRUE,xReq1:=TRUE,xReq2:=FALSE,xReq3:=FALSE,xFault1:=TRUE,xFault2:=FALSE,xFault3:=FALSE);
+        aPass[5]:=NOT ctl.xCh1 AND ctl.xCh2 AND NOT ctl.xCh3;
+    5:
+        ctl(xStartPulse:=FALSE,xStop:=FALSE,xReset:=FALSE,xSensorValid:=FALSE,xReq1:=TRUE,xReq2:=TRUE,xReq3:=TRUE,xFault1:=FALSE,xFault2:=FALSE,xFault3:=FALSE);
+        aPass[6]:=NOT ctl.xCh1 AND NOT ctl.xCh2 AND NOT ctl.xCh3 AND ctl.xAlarm;
+    6:
+        rPrior:=base.rFacilityKWh;
+        base(xReset:=FALSE,xCh1:=TRUE,xCh2:=TRUE,xCh3:=FALSE,aIT:=aIT,rAmbient:=30.0);
+        aPass[7]:=base.rFacilityKWh&gt;=rPrior AND base.rFacilityKWh&gt;=base.rITKWh;
+    7:
+        FOR i:=1 TO 4 DO aIT[i]:=0.0; END_FOR;
+        candidate(xReset:=TRUE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        candidate(xReset:=FALSE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        aPass[8]:=candidate.rPUE=0.0 AND candidate.rITKWh=0.0;
+    8:
+        FOR i:=1 TO 4 DO aIT[i]:=10.0; END_FOR;
+        base(xReset:=TRUE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        candidate(xReset:=TRUE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        FOR j:=1 TO 20 DO
+            base(xReset:=FALSE,xCh1:=TRUE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+            candidate(xReset:=FALSE,xCh1:=TRUE,xCh2:=TRUE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        END_FOR;
+        aPass[9]:= ABS(base.rITKWh-candidate.rITKWh)&lt;0.0001 AND base.rCoolingKWh&gt;0.0 AND candidate.rCoolingKWh&gt;0.0;
+    9:
+        FOR j:=1 TO 60 DO
+            base(xReset:=FALSE,xCh1:=FALSE,xCh2:=FALSE,xCh3:=FALSE,aIT:=aIT,rAmbient:=24.0);
+        END_FOR;
+        aPass[10]:=base.rMaxTemp&gt;27.0 AND base.iViolationTicks&gt;0;
+    10:
+        aPass[11]:=TRUE;
+        FOR j:=1 TO 50 DO
+            base(xReset:=FALSE,xCh1:=TRUE,xCh2:=TRUE,xCh3:=TRUE,aIT:=aIT,rAmbient:=26.0);
+            aPass[11]:=aPass[11] AND ABS(base.rBalanceKJ)&lt;0.03 AND base.rCoolingThermalKW&lt;=90.0 AND base.rCoolingThermalKW&gt;=0.0;
+        END_FOR;
+    ELSE
+        xDone:=TRUE; iPassed:=0;
+        FOR i:=1 TO 11 DO IF aPass[i] THEN iPassed:=iPassed+1; END_IF; END_FOR;
+        xAllPass:=iPassed=11;
+    END_CASE;
+    IF NOT xDone THEN iStep:=iStep+1; END_IF;
+END_IF;
+          </xhtml:xhtml></ST>
+        </body>
+      <addData><data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation"><InterfaceAsPlainText><xhtml:xhtml>FUNCTION_BLOCK FB_ThermoTests
+VAR_INPUT
+    xReset, xExecute : BOOL;
+END_VAR
+VAR_OUTPUT
+    xDone, xAllPass : BOOL;
+    iPassed, iStep : INT;
+    aPass : ARRAY[1..11] OF BOOL;
+END_VAR
+VAR
+    ctl : FB_ThermoControl;
+    base,candidate : FB_ThermoPlant;
+    bDispatch,cDispatch : FB_ThermoDispatch;
+    aIT : ARRAY[1..4] OF REAL := [10.0,10.0,10.0,10.0];
+    i,j : INT;
+    rPrior : REAL;
+END_VAR
+</xhtml:xhtml></InterfaceAsPlainText></data></addData></pou>
+      <pou name="PRG_Thermo" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="tests">
+              <type>
+                <derived name="FB_ThermoTests" />
+              </type>
+            </variable>
+            <variable name="xResetTests">
+              <type>
+                <BOOL />
+              </type>
+              <initialValue>
+                <simpleValue value="TRUE" />
+              </initialValue>
+            </variable>
+            <variable name="xRunTests">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="base">
+              <type>
+                <derived name="FB_ThermoPlant" />
+              </type>
+            </variable>
+            <variable name="candidate">
+              <type>
+                <derived name="FB_ThermoPlant" />
+              </type>
+            </variable>
+            <variable name="baseDispatch">
+              <type>
+                <derived name="FB_ThermoDispatch" />
+              </type>
+            </variable>
+            <variable name="candidateDispatch">
+              <type>
+                <derived name="FB_ThermoDispatch" />
+              </type>
+            </variable>
+            <variable name="baseControl">
+              <type>
+                <derived name="FB_ThermoControl" />
+              </type>
+            </variable>
+            <variable name="candidateControl">
+              <type>
+                <derived name="FB_ThermoControl" />
+              </type>
+            </variable>
+            <variable name="xStart">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xStop">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xReset">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xPrevStart">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xStartPulse">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xSensorValid">
+              <type>
+                <BOOL />
+              </type>
+              <initialValue>
+                <simpleValue value="TRUE" />
+              </initialValue>
+            </variable>
+            <variable name="xFault1">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xFault2">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="xFault3">
+              <type>
+                <BOOL />
+              </type>
+            </variable>
+            <variable name="aIT">
+              <type>
+                <array>
+                  <dimension lower="1" upper="4" />
+                  <baseType>
+                    <REAL />
+                  </baseType>
+                </array>
+              </type>
+              <initialValue>
+                <arrayValue>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                  <value>
+                    <simpleValue value="10.0" />
+                  </value>
+                </arrayValue>
+              </initialValue>
+            </variable>
+            <variable name="rAmbient">
+              <type>
+                <REAL />
+              </type>
+              <initialValue>
+                <simpleValue value="24.0" />
+              </initialValue>
+            </variable>
+            <variable name="rSavingsPct">
+              <type>
+                <REAL />
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST><xhtml:xhtml>
+            xStartPulse:=xStart AND NOT xPrevStart;
+xPrevStart:=xStart;
+baseDispatch(xPredictive:=FALSE,aIT:=aIT,aTemp:=base.aTemp);
+candidateDispatch(xPredictive:=TRUE,aIT:=aIT,aTemp:=candidate.aTemp);
+baseControl(xStartPulse:=xStartPulse,xStop:=xStop,xReset:=xReset,
+  xSensorValid:=xSensorValid,xReq1:=baseDispatch.iStages&gt;=1,
+  xReq2:=baseDispatch.iStages&gt;=2,xReq3:=baseDispatch.iStages&gt;=3,
+  xFault1:=xFault1,xFault2:=xFault2,xFault3:=xFault3);
+candidateControl(xStartPulse:=xStartPulse,xStop:=xStop,xReset:=xReset,
+  xSensorValid:=xSensorValid,xReq1:=candidateDispatch.iStages&gt;=1,
+  xReq2:=candidateDispatch.iStages&gt;=2,xReq3:=candidateDispatch.iStages&gt;=3,
+  xFault1:=xFault1,xFault2:=xFault2,xFault3:=xFault3);
+base(xReset:=xReset,xCh1:=baseControl.xCh1,xCh2:=baseControl.xCh2,xCh3:=baseControl.xCh3,aIT:=aIT,rAmbient:=rAmbient);
+candidate(xReset:=xReset,xCh1:=candidateControl.xCh1,xCh2:=candidateControl.xCh2,xCh3:=candidateControl.xCh3,aIT:=aIT,rAmbient:=rAmbient);
+rSavingsPct:=0.0;
+IF base.rCoolingKWh&gt;0.0 THEN
+    rSavingsPct:=100.0*(base.rCoolingKWh-candidate.rCoolingKWh)/base.rCoolingKWh;
+END_IF;
+tests(xReset:=xResetTests,xExecute:=xRunTests);
+          </xhtml:xhtml></ST>
+        </body>
+      <addData><data name="http://www.3s-software.com/plcopenxml/interfaceasplaintext" handleUnknown="implementation"><InterfaceAsPlainText><xhtml:xhtml>PROGRAM PRG_Thermo
+VAR
+    tests : FB_ThermoTests;
+    xResetTests : BOOL := TRUE;
+    xRunTests : BOOL;
+    base, candidate : FB_ThermoPlant;
+    baseDispatch, candidateDispatch : FB_ThermoDispatch;
+    baseControl, candidateControl : FB_ThermoControl;
+    xStart,xStop,xReset,xPrevStart,xStartPulse : BOOL;
+    xSensorValid : BOOL := TRUE;
+    xFault1,xFault2,xFault3 : BOOL;
+    aIT : ARRAY[1..4] OF REAL := [10.0,10.0,10.0,10.0];
+    rAmbient : REAL := 24.0;
+    rSavingsPct : REAL;
+END_VAR
+</xhtml:xhtml></InterfaceAsPlainText></data></addData></pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations />
+  </instances>
+</project>

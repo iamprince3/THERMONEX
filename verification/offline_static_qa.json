@@ -1,0 +1,43 @@
+{
+  "LD": {
+    "networks": 5,
+    "nodes": 62,
+    "exhaustive_rung_cases": 384
+  },
+  "FB_ThermoControl": {
+    "declarations": 15,
+    "body": "LD"
+  },
+  "FB_ThermoDispatch": {
+    "declarations": 8,
+    "body": "ST"
+  },
+  "FB_ThermoPlant": {
+    "declarations": 24,
+    "body": "ST"
+  },
+  "FB_ThermoTests": {
+    "declarations": 16,
+    "body": "ST"
+  },
+  "PRG_Thermo": {
+    "declarations": 21,
+    "body": "ST"
+  },
+  "xml_sha256": "4f4434e46d9e4d47af0e16c33093cf5ad3596150a1e6b09fe0726281ba5d9296",
+  "xsd_sha256": "591b92ba65018a77c32ab9e606abf27bd810cb1f7761d972a85689531c51e20f",
+  "xsd_valid": true,
+  "scope": "Official XSD, exact ST text, variable metadata and graph truth cases only. No CODESYS import/compile/runtime performed.",
+  "fb_call_signature_checks": 25,
+  "member_reference_checks": 56,
+  "hmi_binding_types_verified": 52,
+  "hmi_layout_overlap_pairs": 0,
+  "independent_analytic_reference": {
+    "zone_temp_C_after_one_tick": 24.041666666666668,
+    "cooling_capacity_shortage_kW": 10.0,
+    "facility_power_kW": 51.975,
+    "modeled_PUE": 1.299375,
+    "thermal_balance_kJ": 1.4210854715202004e-12,
+    "scope": "Hand model formula evaluation, not CODESYS runtime."
+  }
+}

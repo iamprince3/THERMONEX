@@ -1,0 +1,374 @@
+{
+  "visual_build": "PASS",
+  "runtime_gui": "NOT_RUN",
+  "errors": 0,
+  "warnings": 0,
+  "name": "THERMONEX",
+  "bindings": [
+    {
+      "label": "Start",
+      "element_id": "4",
+      "actual_action": "NATIVE_PRESS_RELEASE_ACTION",
+      "requested_mode": "tap",
+      "tag": "PRG_Thermo.xStart"
+    },
+    {
+      "label": "Stop",
+      "element_id": "5",
+      "actual_action": "NATIVE_PRESS_RELEASE_ACTION",
+      "requested_mode": "tap",
+      "tag": "PRG_Thermo.xStop"
+    },
+    {
+      "label": "Reset",
+      "element_id": "6",
+      "actual_action": "NATIVE_PRESS_RELEASE_ACTION",
+      "requested_mode": "tap",
+      "tag": "PRG_Thermo.xReset"
+    },
+    {
+      "label": "Reset tests",
+      "element_id": "7",
+      "actual_action": "NATIVE_TOGGLE_ACTION",
+      "requested_mode": "toggle",
+      "tag": "PRG_Thermo.xResetTests"
+    },
+    {
+      "label": "Run tests",
+      "element_id": "8",
+      "actual_action": "NATIVE_TOGGLE_ACTION",
+      "requested_mode": "toggle",
+      "tag": "PRG_Thermo.xRunTests"
+    },
+    {
+      "label": "Test done",
+      "element_id": "9",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.tests.xDone"
+    },
+    {
+      "label": "Assertions pass",
+      "element_id": "10",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.tests.iPassed"
+    },
+    {
+      "label": "All pass",
+      "element_id": "11",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.tests.xAllPass"
+    },
+    {
+      "label": "Ambient",
+      "element_id": "12",
+      "actual_action": "BOUNDED_WRITE_DIALOG",
+      "requested_mode": "write",
+      "tag": "PRG_Thermo.rAmbient"
+    },
+    {
+      "label": "Sensor valid",
+      "element_id": "13",
+      "actual_action": "NATIVE_TOGGLE_ACTION",
+      "requested_mode": "toggle",
+      "tag": "PRG_Thermo.xSensorValid"
+    },
+    {
+      "label": "Chiller 1 fault",
+      "element_id": "14",
+      "actual_action": "NATIVE_TOGGLE_ACTION",
+      "requested_mode": "toggle",
+      "tag": "PRG_Thermo.xFault1"
+    },
+    {
+      "label": "Chiller 2 fault",
+      "element_id": "15",
+      "actual_action": "NATIVE_TOGGLE_ACTION",
+      "requested_mode": "toggle",
+      "tag": "PRG_Thermo.xFault2"
+    },
+    {
+      "label": "Chiller 3 fault",
+      "element_id": "16",
+      "actual_action": "NATIVE_TOGGLE_ACTION",
+      "requested_mode": "toggle",
+      "tag": "PRG_Thermo.xFault3"
+    },
+    {
+      "label": "IT zone 1",
+      "element_id": "17",
+      "actual_action": "BOUNDED_WRITE_DIALOG",
+      "requested_mode": "write",
+      "tag": "PRG_Thermo.aIT[1]"
+    },
+    {
+      "label": "IT zone 2",
+      "element_id": "18",
+      "actual_action": "BOUNDED_WRITE_DIALOG",
+      "requested_mode": "write",
+      "tag": "PRG_Thermo.aIT[2]"
+    },
+    {
+      "label": "IT zone 3",
+      "element_id": "19",
+      "actual_action": "BOUNDED_WRITE_DIALOG",
+      "requested_mode": "write",
+      "tag": "PRG_Thermo.aIT[3]"
+    },
+    {
+      "label": "IT zone 4",
+      "element_id": "20",
+      "actual_action": "BOUNDED_WRITE_DIALOG",
+      "requested_mode": "write",
+      "tag": "PRG_Thermo.aIT[4]"
+    },
+    {
+      "label": "base zone 1",
+      "element_id": "21",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.aTemp[1]"
+    },
+    {
+      "label": "base zone 2",
+      "element_id": "22",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.aTemp[2]"
+    },
+    {
+      "label": "base zone 3",
+      "element_id": "23",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.aTemp[3]"
+    },
+    {
+      "label": "base zone 4",
+      "element_id": "24",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.aTemp[4]"
+    },
+    {
+      "label": "base Chiller 1",
+      "element_id": "25",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.baseControl.xCh1"
+    },
+    {
+      "label": "base Chiller 2",
+      "element_id": "26",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.baseControl.xCh2"
+    },
+    {
+      "label": "base Chiller 3",
+      "element_id": "27",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.baseControl.xCh3"
+    },
+    {
+      "label": "base Cooling thermal",
+      "element_id": "28",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rCoolingThermalKW"
+    },
+    {
+      "label": "base Capacity shortage",
+      "element_id": "29",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rCapacityShortKW"
+    },
+    {
+      "label": "base Cooling energy",
+      "element_id": "30",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rCoolingKWh"
+    },
+    {
+      "label": "base Facility energy",
+      "element_id": "31",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rFacilityKWh"
+    },
+    {
+      "label": "base IT energy",
+      "element_id": "32",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rITKWh"
+    },
+    {
+      "label": "base Modeled PUE",
+      "element_id": "33",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rPUE"
+    },
+    {
+      "label": "base Energy residual",
+      "element_id": "34",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.rBalanceKJ"
+    },
+    {
+      "label": "base Violation ticks",
+      "element_id": "35",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.base.iViolationTicks"
+    },
+    {
+      "label": "base alarm",
+      "element_id": "36",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.baseControl.xAlarm"
+    },
+    {
+      "label": "base stage request",
+      "element_id": "37",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.baseDispatch.iStages"
+    },
+    {
+      "label": "candidate zone 1",
+      "element_id": "38",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.aTemp[1]"
+    },
+    {
+      "label": "candidate zone 2",
+      "element_id": "39",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.aTemp[2]"
+    },
+    {
+      "label": "candidate zone 3",
+      "element_id": "40",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.aTemp[3]"
+    },
+    {
+      "label": "candidate zone 4",
+      "element_id": "41",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.aTemp[4]"
+    },
+    {
+      "label": "candidate Chiller 1",
+      "element_id": "42",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidateControl.xCh1"
+    },
+    {
+      "label": "candidate Chiller 2",
+      "element_id": "43",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidateControl.xCh2"
+    },
+    {
+      "label": "candidate Chiller 3",
+      "element_id": "44",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidateControl.xCh3"
+    },
+    {
+      "label": "candidate Cooling thermal",
+      "element_id": "45",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rCoolingThermalKW"
+    },
+    {
+      "label": "candidate Capacity shortage",
+      "element_id": "46",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rCapacityShortKW"
+    },
+    {
+      "label": "candidate Cooling energy",
+      "element_id": "47",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rCoolingKWh"
+    },
+    {
+      "label": "candidate Facility energy",
+      "element_id": "48",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rFacilityKWh"
+    },
+    {
+      "label": "candidate IT energy",
+      "element_id": "49",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rITKWh"
+    },
+    {
+      "label": "candidate Modeled PUE",
+      "element_id": "50",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rPUE"
+    },
+    {
+      "label": "candidate Energy residual",
+      "element_id": "51",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.rBalanceKJ"
+    },
+    {
+      "label": "candidate Violation ticks",
+      "element_id": "52",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidate.iViolationTicks"
+    },
+    {
+      "label": "candidate alarm",
+      "element_id": "53",
+      "actual_action": "READ_BOOL",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidateControl.xAlarm"
+    },
+    {
+      "label": "candidate stage request",
+      "element_id": "54",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.candidateDispatch.iStages"
+    },
+    {
+      "label": "Cooling delta (not validated savings)",
+      "element_id": "55",
+      "actual_action": "READ_VALUE",
+      "requested_mode": "read",
+      "tag": "PRG_Thermo.rSavingsPct"
+    }
+  ],
+  "fallback_controls": 0
+}

@@ -1,0 +1,3 @@
+SIMULATION VERIFIED; no physical controller connection
+{"values": {"PRG_Thermo.tests.iPassed": "INT#0", "PRG_Thermo.tests.xDone": "FALSE", "PRG_Thermo.tests.iStep": "INT#8", "PRG_Thermo.tests.xAllPass": "FALSE"}, "elapsed": 0.0}
+RESULT {"actual_passed": 11, "actual_failed": 0, "native_runtime": "PASS", "name": "THERMONEX", "expected": 11, "actual_executed": 11, "application_state": "run", "per_assertion": [true, true, true, true, true, true, true, true, true, true, true]}
