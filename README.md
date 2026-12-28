@@ -4,6 +4,16 @@
 
 Native CODESYS staged thermal-zone cooling and comparative virtual dispatch. This is an isolated research demonstrator using native CODESYS and IEC 61131-3, not a commissioned industrial plant.
 
+## Actual native V2 runtime screenshots (28 Dec 2026)
+
+[![Seven genuine THERMONEX native CODESYS V2 simulation frames, sampling the original 210-second GUI recording](media/actual_native_v2_runtime_contact_sheet.jpg)](media/actual_native_v2_runtime_contact_sheet.jpg)
+
+**Evidence scope:** seven timestamped samples at 0, 40, 80, 120, 160, 195 and 209 seconds, taken from a genuine 1920×1080, 15 fps, 210-second native CODESYS V2 GUI recording in built-in isolated simulation. Observed reset/start, IT zone 1 input from 10 to 18 kW, ambient input from 24 to 30 °C, changing virtual thermal/energy/PUE/capacity readback, and Stop with all six modeled chillers off and 0 kW cooling. This is a contact sheet of actual screenshots, not a continuous video attached to this repository or a physical installation.
+
+**Partial GUI acceptance:** Chiller 1 fault and Reset tests / Run tests toggles were attempted but did not visibly latch; GUI test counters stayed at zero. The V2 GUI session does not establish full HMI acceptance or fault behavior. The separately executed V3 native core acceptance passed 11/11; V3 GUI operation has not been verified. The original source-stage table and limitations below are retained as historical evidence; the new GUI observations supersede the earlier no-capture statement only within this V2 scope.
+
+Contact sheet SHA-256: `3282f01715ae3e62055825fb4765a54831a07bbbded596f88ccad2fb66bbdd98`. No physical controller, HVAC plant, calibrated field measurements, live grid or safety certification is claimed.
+
 ![Actual native acceptance readback chart](media/native_acceptance_readback.png)
 
 ## Engineering objective and design
